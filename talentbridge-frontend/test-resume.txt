@@ -1,0 +1,4 @@
+Test resume content for End-to-End smoke test.
+Name: Test User
+Email: testuser@example.com
+Experience: 3 years

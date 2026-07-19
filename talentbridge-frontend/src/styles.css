@@ -1,0 +1,3 @@
+/* Minimal global styles for TalentBridge */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { padding-top: 1rem; }

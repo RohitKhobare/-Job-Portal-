@@ -1,0 +1,1 @@
+{"ast":null,"code":"/** Polyfills for the Angular application. Keep minimal. */\n// Zone.js is required by default for Angular's change detection.\nimport 'zone.js';","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
